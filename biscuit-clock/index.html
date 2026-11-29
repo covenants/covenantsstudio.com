@@ -186,7 +186,8 @@
 <script>
 /* ---- Settings: the only line to change on Apple approval day ---- */
 var IOS_LIVE = true;    // Biscuit Clock is live on the App Store (Nov 29, 2026)
-var APP_STORE_URL = "https://apps.apple.com/app/id6836522787";
+var APP_STORE_URL = "https://apps.apple.com/app/apple-store/id6836522787";
+var APPLE_PROVIDER_ID = "129824809"; // App Store Connect campaign attribution (pt)
 var PLAY_ID = "com.biscuitclock.app";
 /* ----------------------------------------------------------------- */
 
@@ -211,7 +212,9 @@ var PLAY_ID = "com.biscuitclock.app";
     if (IOS_LIVE) {
       b.classList.add("live");
       b.querySelector("[data-ios-label]").innerHTML = "<small>Download on the</small><strong>App Store</strong>";
-      b.addEventListener("click", function () { location.href = APP_STORE_URL + (c ? "?ct=" + c : ""); });
+      b.addEventListener("click", function () {
+        location.href = APP_STORE_URL + "?pt=" + APPLE_PROVIDER_ID + "&ct=" + encodeURIComponent(c || "website") + "&mt=8";
+      });
     } else {
       b.setAttribute("aria-controls", "waitlist");
       b.addEventListener("click", function () {
