@@ -47,3 +47,11 @@ main.doc ul,main.doc ol{padding-left:22px}
 code{font-size:.92em;overflow-wrap:anywhere}
 .back{display:inline-block;margin-bottom:18px;font-size:15px;text-decoration:none}
 @media (max-width:560px){nav.top a{margin-left:14px}.hero{padding-top:48px}}
+
+.studio-shop h2{font-size:22px;line-height:1.25;margin:0}
+.studio-shop p{margin:0}
+@media(max-width:600px){
+  header.site .wrap{height:auto;align-items:flex-start;flex-direction:column;gap:4px;padding-block:14px 0}
+  nav.top{display:flex;flex-wrap:wrap;gap:0 18px}
+  nav.top a{display:inline-flex;align-items:center;min-height:44px;margin:0}
+}
