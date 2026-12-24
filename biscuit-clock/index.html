@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Biscuit Clock: a cosy focus timer with a very good dog</title>
-<meta name="description" content="A gentle focus timer in a hand-painted meadow. Your dog wanders off while you work and comes running back for a biscuit when the timer ends. Free on iPhone and Google Play.">
+<title>Biscuit Clock: Pomodoro Focus Timer for iPhone and Android</title>
+<meta name="description" content="A gentle focus timer in a hand-painted meadow. Your dog wanders off while you work and comes running back for a biscuit when the timer ends. Available for iPhone and Android.">
 <meta name="theme-color" content="#fff8ec">
 <link rel="canonical" href="https://covenantsstudio.com/biscuit-clock/">
 <meta property="og:type" content="website">
@@ -17,10 +17,38 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="icon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:site_name" content="Covenants Studio">
+<meta property="og:image:alt" content="Biscuit Clock focus timer">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Biscuit Clock",
+  "url": "https://covenantsstudio.com/biscuit-clock/",
+  "image": "https://covenantsstudio.com/biscuit-clock/icon.png",
+  "applicationCategory": "ProductivityApplication",
+  "operatingSystem": [
+    "Android",
+    "iOS"
+  ],
+  "description": "Set a Pomodoro timer and watch your dog explore a meadow. When it comes running back, it’s time for a break.",
+  "downloadUrl": [
+    "https://apps.apple.com/us/app/id6836522787",
+    "https://play.google.com/store/apps/details?id=com.biscuitclock.app"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Covenants Studio",
+    "url": "https://covenantsstudio.com/"
+  }
+}
+</script>
 <style>
+  body{overflow-wrap:anywhere}
+  :focus-visible{outline:3px solid var(--brick-dk);outline-offset:4px}
   :root{
     --cream:#fff8ec; --paper:#fffdf8; --ink:#3a2a1f; --muted:#7a6656; --rule:#eadfcd;
-    --brick:#c8503a; --brick-dk:#a63f2c; --honey:#e9b04f; --honey-dk:#c9912f; --leaf:#5b7a4a;
+    --brick:#ae402c; --brick-dk:#a63f2c; --honey:#e9b04f; --honey-dk:#c9912f; --leaf:#5b7a4a;
     --serif: "Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
     --sans: system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
   }
@@ -42,7 +70,7 @@
   .get{display:flex;flex-direction:column;gap:12px;max-width:380px}
   .btn{display:flex;align-items:center;gap:14px;text-decoration:none;border-radius:16px;padding:14px 18px;border:0;font:inherit;cursor:pointer;text-align:left;width:100%}
   .btn svg{flex:none;width:28px;height:28px}
-  .btn small{display:block;font-size:12.5px;opacity:.85;line-height:1.2}
+  .btn small{display:block;font-size:12.5px;opacity:1;line-height:1.2}
   .btn strong{display:block;font-size:18px;line-height:1.25}
   .btn.play{background:var(--brick);color:#fff;box-shadow:0 6px 18px -8px var(--brick-dk)}
   .btn.play:hover{background:var(--brick-dk)}
@@ -50,11 +78,6 @@
   .btn.ios.live{background:#1d1d1f;color:#fff;border-color:#1d1d1f}
   .btn.ios:hover{border-color:var(--honey-dk)}
   .note{font-size:14px;color:var(--muted);margin:2px 4px 0}
-  .waitlist{display:none;background:var(--paper);border:1.5px solid var(--rule);border-radius:16px;padding:16px 18px}
-  .waitlist p{margin:0 0 12px;font-size:15.5px}
-  .waitlist a.mail{display:inline-block;background:var(--honey);color:var(--ink);font-weight:700;text-decoration:none;border-radius:999px;padding:10px 18px}
-  .waitlist a.mail:hover{background:var(--honey-dk)}
-  .waitlist.open{display:block}
 
   .phones{position:relative;height:560px}
   .phone{position:absolute;width:250px;aspect-ratio:9/16;border-radius:30px;overflow:hidden;background:#000;
@@ -115,22 +138,18 @@
 <main class="wrap">
   <section class="hero">
     <div>
-      <h1>A focus timer with a very good dog.</h1>
+      <h1>A Pomodoro timer with a very good dog.</h1>
       <p class="lede">Start the timer and your dog wanders off into the meadow. When time's up, it comes running back for a biscuit.</p>
 
       <div class="get" data-get>
-        <a class="btn play" data-play href="https://play.google.com/store/apps/details?id=com.biscuitclock.app" rel="noopener">
+        <a class="btn play" data-play href="https://play.google.com/store/apps/details?id=com.biscuitclock.app&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dcreator%26utm_campaign%3Dbiscuit_launch" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.2 2.6c-.2.2-.3.6-.3 1v16.8c0 .4.1.8.3 1l9.4-9.4-9.4-9.4Zm10.5 10.5-2.4 2.4-7 7c.4.1.8 0 1.2-.2l11-6.3-2.8-2.9Zm3.9-3.8-3.2-1.9-3 3 3 3 3.2-1.9c.9-.5.9-1.7 0-2.2ZM6 1.8c-.4-.2-.8-.3-1.2-.2l7 7 2.4 2.4 2.8-2.9L6 1.8Z"/></svg>
           <span><small>Free on</small><strong>Google Play</strong></span>
         </a>
-        <button class="btn ios" type="button" data-ios>
+        <a class="btn ios live" data-ios href="https://apps.apple.com/app/apple-store/id6836522787?pt=129824809&amp;ct=website&amp;mt=8" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1ZM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.2.7-3 1.5-.6.7-1.2 1.9-1 3.1 1.1.1 2.3-.6 3-1.4Z"/></svg>
-          <span data-ios-label><small>Coming soon to</small><strong>iPhone</strong></span>
-        </button>
-        <div class="waitlist" data-waitlist>
-          <p>Apple is reviewing the iPhone version right now. Tap below to send us a quick email, and we'll reply with the App Store link the day it's out. Just that one email, nothing else.</p>
-          <a class="mail" data-mail href="mailto:support@covenantsstudio.com">Email me when it's on iPhone</a>
-        </div>
+          <span><small>Download on the</small><strong>App Store</strong></span>
+        </a>
         <p class="note">Four dogs and every timer feature are free. No account, no ads.</p>
       </div>
     </div>
@@ -157,23 +176,23 @@
       <li>Four free dogs, each with a bandana and a little bell</li>
       <li>Focus and break lengths you choose, with rounds</li>
       <li>A daily schedule, so focus starts when you do</li>
-      <li>Works offline, with no account and no ads</li>
+      <li>Works offline after your dogs download, with no account or ads</li>
       <li>Your timer and settings stay on your phone</li>
     </ul>
-    <p class="pro">Biscuit Pro adds ten more dogs, the snack tin and every future pack, monthly, yearly with a 7-day free trial, or as one lifetime purchase.</p>
+    <p class="pro">Biscuit Pro adds ten more dogs, the snack tin and every future pack, with monthly, yearly or lifetime options. See your store for current terms.</p>
   </section>
 
   <section class="again">
     <p>Bring a dog to your next focus session.</p>
     <div class="get" data-get>
-      <a class="btn play" data-play href="https://play.google.com/store/apps/details?id=com.biscuitclock.app" rel="noopener">
+      <a class="btn play" data-play href="https://play.google.com/store/apps/details?id=com.biscuitclock.app&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dcreator%26utm_campaign%3Dbiscuit_launch" rel="noopener">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.2 2.6c-.2.2-.3.6-.3 1v16.8c0 .4.1.8.3 1l9.4-9.4-9.4-9.4Zm10.5 10.5-2.4 2.4-7 7c.4.1.8 0 1.2-.2l11-6.3-2.8-2.9Zm3.9-3.8-3.2-1.9-3 3 3 3 3.2-1.9c.9-.5.9-1.7 0-2.2ZM6 1.8c-.4-.2-.8-.3-1.2-.2l7 7 2.4 2.4 2.8-2.9L6 1.8Z"/></svg>
         <span><small>Free on</small><strong>Google Play</strong></span>
       </a>
-      <button class="btn ios" type="button" data-ios>
+      <a class="btn ios live" data-ios href="https://apps.apple.com/app/apple-store/id6836522787?pt=129824809&amp;ct=website&amp;mt=8" rel="noopener">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1ZM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.2.7-3 1.5-.6.7-1.2 1.9-1 3.1 1.1.1 2.3-.6 3-1.4Z"/></svg>
-        <span data-ios-label><small>Coming soon to</small><strong>iPhone</strong></span>
-      </button>
+        <span><small>Download on the</small><strong>App Store</strong></span>
+      </a>
     </div>
   </section>
 </main>
@@ -184,46 +203,23 @@
 </div></footer>
 
 <script>
-/* ---- Settings: the only line to change on Apple approval day ---- */
-var IOS_LIVE = true;    // Biscuit Clock is live on the App Store (Nov 29, 2026)
-var APP_STORE_URL = "https://apps.apple.com/app/apple-store/id6836522787";
-var APPLE_PROVIDER_ID = "129824809"; // App Store Connect campaign attribution (pt)
-var PLAY_ID = "com.biscuitclock.app";
-/* ----------------------------------------------------------------- */
-
 (function () {
-  // Optional creator tag: covenantsstudio.com/biscuit-clock/?c=maya
-  var c = "";
-  try { c = (new URLSearchParams(location.search).get("c") || "").replace(/[^a-z0-9_-]/gi, "").slice(0, 40); } catch (e) {}
-
-  // Google Play install referrer: shows up as the campaign source in Play Console
-  var ref = "utm_source=" + (c || "website") + "&utm_medium=creator&utm_campaign=biscuit_launch";
-  var playUrl = "https://play.google.com/store/apps/details?id=" + PLAY_ID + "&referrer=" + encodeURIComponent(ref);
-  document.querySelectorAll("[data-play]").forEach(function (a) { a.href = playUrl; });
-
-  var subject = "Biscuit Clock iPhone waitlist" + (c ? " (" + c + ")" : "");
-  var body = "Please email me once when Biscuit Clock is on the App Store.";
-  document.querySelectorAll("[data-mail]").forEach(function (a) {
-    a.href = "mailto:support@covenantsstudio.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
-  });
-
-  var waitlist = document.querySelector("[data-waitlist]");
-  document.querySelectorAll("[data-ios]").forEach(function (b) {
-    if (IOS_LIVE) {
-      b.classList.add("live");
-      b.querySelector("[data-ios-label]").innerHTML = "<small>Download on the</small><strong>App Store</strong>";
-      b.addEventListener("click", function () {
-        location.href = APP_STORE_URL + "?pt=" + APPLE_PROVIDER_ID + "&ct=" + encodeURIComponent(c || "website") + "&mt=8";
-      });
-    } else {
-      b.setAttribute("aria-controls", "waitlist");
-      b.addEventListener("click", function () {
-        waitlist.classList.add("open");
-        waitlist.scrollIntoView({ behavior: "smooth", block: "center" });
-      });
-    }
-  });
-  if (waitlist) waitlist.id = "waitlist";
+  // Optional creator tag, e.g. /biscuit-clock/?c=maya
+  const creator = (new URLSearchParams(location.search).get("c") || "")
+    .replace(/[^a-z0-9_-]/gi, "").slice(0, 40);
+  if (creator) {
+    document.querySelectorAll("[data-ios], [data-play]").forEach(function (link) {
+      const url = new URL(link.href);
+      if (link.hasAttribute("data-ios")) {
+        url.searchParams.set("ct", creator);
+      } else {
+        const ref = new URLSearchParams(url.searchParams.get("referrer"));
+        ref.set("utm_source", creator);
+        url.searchParams.set("referrer", ref.toString());
+      }
+      link.href = url.href;
+    });
+  }
 
   // Put the visitor's own store first
   var ua = navigator.userAgent || "";
@@ -232,7 +228,6 @@ var PLAY_ID = "com.biscuitclock.app";
     document.querySelectorAll("[data-get]").forEach(function (g) {
       var ios = g.querySelector("[data-ios]"); if (ios) g.insertBefore(ios, g.firstChild);
     });
-    if (!IOS_LIVE && waitlist) waitlist.classList.add("open");
   }
 })();
 </script>
