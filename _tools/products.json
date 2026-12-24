@@ -1,0 +1,49 @@
+[
+  {
+    "slug": "kinladle",
+    "name": "KinLadle",
+    "title": "KinLadle: Family Recipes",
+    "category": "LifestyleApplication",
+    "package": "com.covenants.kinladle",
+    "policy": "kinladle-android",
+    "theme": "kitchen",
+    "heading": "Keep the little details that make it taste like home.",
+    "description": "Build a family cookbook on Android. Save a photo of the recipe card, record a tip in the cook’s own voice and follow along the next time you make it.",
+    "coverAlt": "KinLadle cookbook with a search field, favorites and Sunday rice pudding",
+    "guide": "From the first stir to the family table",
+    "features": [
+      ["Write it down together", "Start with a dish, the person who taught you and the ingredients. Add the steps while you cook.", "Sunday rice pudding recipe with individual steps and a PDF sharing option"],
+      ["Save the tricky part", "What does “until creamy” look like? Add a photo or ask permission to record up to 45 seconds of advice for that step.", "Step memory with options for a voice note, a photo and an approximate amount"],
+      ["Cook it again", "Search by ingredient or cook. Check off ingredients and read your saved tips as you go, one step at a time.", "Cooking view showing how slowly the trail of a spoon should close"]
+    ],
+    "faq": [
+      ["Can I send a recipe to someone else?", "Yes. Share a PDF with the recipe and its cover photo. Voice notes, corrections and other step memories stay out of the PDF."],
+      ["Where does my cookbook live?", "KinLadle saves it on this device without an account or cloud sync. Removing the app can erase your cookbook. Keep original photos and recordings separately."],
+      ["Can I restore my cookbook from a PDF?", "No. A PDF is a recipe card for reading or sharing. It cannot restore your cookbook."]
+    ]
+  },
+  {
+    "slug": "where-it-lives",
+    "name": "Where It Lives",
+    "title": "Where It Lives: Home Inventory",
+    "category": "UtilitiesApplication",
+    "package": "com.covenants.where_it_lives",
+    "apple": "6849718513",
+    "policy": "where-it-lives",
+    "theme": "inventory",
+    "heading": "Which box has the spare keys?",
+    "description": "Make a searchable home inventory on iPhone or Android. Give each box or drawer a name, add a shelf hint and find your things by item or room.",
+    "coverAlt": "Where It Lives home inventory with a blue bin, desk drawer and camping gear",
+    "guide": "Start with one drawer",
+    "features": [
+      ["Name the spot", "Pick a room and name the box or drawer. List what’s inside, separating items with commas or new lines.", "Add your first storage spot with a list of items and an optional photo"],
+      ["Ask where it went", "Try “Where did I put my passport?” or narrow your search to a single room.", "Search results for a passport in the blue bin in the hall closet"],
+      ["Go to the right shelf", "Use the photo and shelf hint to recognize the container. If you move an item, update its spot in the app.", "Blue bin details showing the top shelf, a passport, spare keys and sunglasses"]
+    ],
+    "faq": [
+      ["Do I need a photo for every box?", "No. A name and a list work on their own. A photo can help you tell similar containers apart."],
+      ["Can I use it while moving?", "Yes. List items as you pack, then search for them before opening a box. Move items to new spots as you unpack."],
+      ["Who can see my inventory?", "Your inventory stays on this device. Anyone who can open the app can see it, so leave out sensitive information and photos of documents. Removing the app can erase your lists."]
+    ]
+  }
+]

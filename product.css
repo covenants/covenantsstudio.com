@@ -1,0 +1,73 @@
+/* Shared layout for the app previews. */
+*{box-sizing:border-box}
+.kitchen{
+  --paper:#fff8eb;--surface:#fffdf9;--ink:#392519;--muted:#715345;
+  --accent:#a5341a;--wash:#f7d9b0;--rule:#e3cdbb;--heading:Georgia,serif
+}
+.inventory{
+  --paper:#f2f5ff;--surface:#fff;--ink:#222547;--muted:#495472;
+  --accent:#323f87;--wash:#ffcd73;--rule:#d1d8ec;--heading:system-ui,sans-serif
+}
+body{margin:0;font:17px/1.6 system-ui,sans-serif;color:var(--ink);background:var(--paper);overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid currentColor;outline-offset:5px}
+.wrap{width:min(1100px,90%);margin-inline:auto}
+header,nav,.studio,h1,.stores,footer .wrap{display:flex;align-items:center;flex-wrap:wrap}
+header{padding:18px 0;justify-content:space-between;border-bottom:1px solid var(--rule)}
+nav,footer .wrap{gap:0 26px;font-size:15px}
+header a,footer a{padding:10px 0;text-decoration:none}
+header a:hover,footer a:hover{text-decoration:underline}
+.studio{gap:10px;font-weight:700}
+.studio span{display:grid;place-items:center;background:var(--ink);color:var(--paper);width:30px;height:30px;border-radius:9px}
+.intro{display:grid;grid-template-columns:1.24fr 1fr;gap:6%;align-items:center;padding-block:64px 80px}
+h1,h2,h3,p,ol{margin:0}
+h1{gap:16px;font:700 1.65rem/1.15 var(--heading);letter-spacing:-.035em}
+h1 img{border-radius:22%;box-shadow:0 4px 12px #43230418}
+.headline,h2,h3{font:700 clamp(2.65rem,5.3vw,4.6rem)/1.04 var(--heading);letter-spacing:-.045em;text-wrap:balance}
+.headline{margin:28px 0 22px}
+.description{font-size:1.15rem;color:var(--muted);max-width:45ch}
+.stores{gap:12px;margin-top:30px}
+.download{display:inline-flex;gap:12px;align-items:center;padding:15px 21px;border-radius:14px;text-decoration:none;color:white;background:var(--accent);font-size:1rem;font-weight:650}
+.download:hover{background:var(--ink)}
+.download:focus-visible{outline-color:var(--ink)}
+.showcase{position:relative;isolation:isolate;display:grid;place-items:center}
+.showcase:before,.showcase:after{position:absolute;content:"";width:100%;aspect-ratio:1;z-index:-1;border-radius:50%;background:var(--wash)}
+.showcase:after{width:90%;background:transparent;border:2px dashed var(--paper)}
+.inventory .showcase:before,.inventory .showcase:after{border-radius:24%;transform:rotate(-9deg)}
+.showcase img{width:min(72%,305px);height:auto;border-radius:32px;box-shadow:0 24px 48px -18px #24130b70;transform:rotate(3deg)}
+.kitchen .showcase img{border:6px solid var(--ink)}
+#tour{background:var(--surface);padding-block:80px}
+.kicker{color:var(--accent);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:750;margin-bottom:12px}
+h2{font-size:clamp(2rem,4vw,3.2rem)}
+ol{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;list-style:none;padding:0;margin-top:40px}
+li a{background:var(--paper);display:grid;place-items:center;padding:24px 0;border-radius:24px;cursor:zoom-in}
+li img{width:75%;height:auto;border-radius:16px;box-shadow:0 8px 24px #231a1820}
+h3{font-size:1.5rem;margin:24px 0 10px;line-height:1.2;letter-spacing:-.025em}
+li p,details p{color:var(--muted)}
+#faq{display:grid;grid-template-columns:1fr 1.4fr;gap:6%;padding-block:80px}
+details{border-top:1px solid var(--rule)}
+details:last-child{border-bottom:1px solid var(--rule)}
+summary{cursor:pointer;padding-block:20px;font-weight:650}
+summary::marker{color:var(--accent)}
+details p{margin-bottom:20px}
+footer{background:var(--ink);color:var(--paper);padding:26px 0}
+footer strong{margin-right:auto;font-size:1.15rem}
+@media(max-width:800px){
+  .intro,#faq,ol{grid-template-columns:1fr;gap:40px}
+  .intro,#tour,#faq{padding-block:44px}
+  .intro>div,li{max-width:34rem;margin-inline:auto;width:100%}
+  .intro .showcase{max-width:380px}
+  .inventory .showcase:before{width:92%}
+  .inventory .showcase:after{width:82%}
+  .showcase img{width:60%}
+  li img{width:min(240px,78%)}
+  header{padding-block:8px}
+  h1 img{width:52px;height:52px}
+  footer strong{width:100%}
+  .download{padding:14px 16px;font-size:15px}
+}
+@media(max-width:450px){
+  .download{flex:1 1 100%;justify-content:center}
+  .description{font-size:1.05rem}
+  .headline{margin-top:20px}
+}
